@@ -6,5 +6,5 @@ class ApiEndpoints {
 
 
   static const refresh = "/auth/refresh";
-  static const home = "/emp";
+  static const home = "/products";
 }

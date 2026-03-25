@@ -1,4 +1,5 @@
 import 'package:emart_stucture/core/network/api_endpoin.dart';
+import 'package:emart_stucture/features/home/models/product_model.dart';
 import 'package:retrofit/http.dart';
 @RestApi() 
 abstract class ApiService {
@@ -14,5 +15,5 @@ abstract class ApiService {
   Future<dynamic> getProfile();
 
   @GET(ApiEndpoints.home)
-  Future<dynamic> getHome();
+  Future<List<ProductModel>>? getHome();
 }
